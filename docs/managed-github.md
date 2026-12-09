@@ -1,6 +1,6 @@
 # Managed hosting: GitHub through the control plane
 
-In managed hosting, one GitHub App belongs to the hosting provider's control plane (opend-hosted), not to each OpenD instance. The control plane installs it for each tenant, mints installation tokens for the tenant's repositories, signs readers in with GitHub as an OIDC provider, and forwards GitHub's push webhooks. This page is the contract between an OpenD instance and the control plane. The OpenD side is in `packages/worker/src/broker.ts` (`GitHubBroker`), `packages/worker/src/connection.ts` and the admin console; see [ADR 0011](adr/0011-admin-console-and-github-connection.md).
+In managed hosting, one GitHub App belongs to the hosting provider's control plane, not to each OpenD instance. (Desktop Machine Shop's control plane, `opend-hosted`, implemented this contract until its managed service closed in December 2026; there is no managed OpenD service today.) The control plane installs it for each tenant, mints installation tokens for the tenant's repositories, signs readers in with GitHub as an OIDC provider, and forwards GitHub's push webhooks. This page is the contract between an OpenD instance and the control plane. The OpenD side is in `packages/worker/src/broker.ts` (`GitHubBroker`), `packages/worker/src/connection.ts` and the admin console; see [ADR 0011](adr/0011-admin-console-and-github-connection.md).
 
 ## Instance configuration
 
@@ -72,8 +72,8 @@ provider's audit log only. Both answer:
     { "type": "CNAME", "name": "docs", "value": "x.up.railway.app", "propagated": false }
   ],
   "checkedAt": "2026-10-25T09:30:00Z",
-  "defaultAddress": "https://acme.opend.app",
-  "publicUrl": "https://acme.opend.app",
+  "defaultAddress": "https://acme.docs-host.example",
+  "publicUrl": "https://acme.docs-host.example",
   "available": true,
   "unavailableReason": null,
   "error": null

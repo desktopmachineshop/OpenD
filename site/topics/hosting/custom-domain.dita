@@ -9,8 +9,8 @@
     <context>
       <p>On a managed site the hosting provider attaches the domain and switches the site over once your DNS
         is ready. Until then the site keeps its own address, so sign-in and links keep working, and the
-        site's own address (such as <codeph>acme.opend.app</codeph>) keeps working afterwards too. Owners can
-        do the same from their account panel at <codeph>https://opend.app/account</codeph>.</p>
+        site's own address (such as <codeph>acme.docs-host.example</codeph>) keeps working afterwards too. The
+        provider may also offer this in its own account panel.</p>
       <p>A subdomain such as <codeph>docs.example.com</codeph> is the easiest choice: it needs one
         <codeph>CNAME</codeph> record. A domain belongs to one site at a time.</p>
     </context>
