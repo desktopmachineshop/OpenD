@@ -1,6 +1,6 @@
 name: Publish image
 
-# Versioned images for self-hosters and the managed service:
+# Versioned images for self-hosters and hosting providers:
 #   main      -> ghcr.io/<owner>/opend:edge and :sha-<short>
 #   v1.2.3    -> :1.2.3, :1.2 and :latest
 # Run it by hand on main with a version (Actions -> Publish image -> Run workflow)
